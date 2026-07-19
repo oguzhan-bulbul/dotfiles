@@ -39,6 +39,18 @@ if ! command -v stow >/dev/null 2>&1; then
   fi
 fi
 
+# sdkman is curl-installed (not in Brewfile): the brew tap keeps SDKs inside
+# brew's libexec, where an upgrade can wipe them. rcupdate=false because the
+# repo .zshrc already contains the init lines — the installer must not append.
+if [[ ! -d "$HOME/.sdkman" ]]; then
+  if [[ $DRY_RUN -eq 1 ]]; then
+    echo "would install: sdkman (via curl)"
+  else
+    echo "installing sdkman..."
+    curl -s "https://get.sdkman.io?rcupdate=false" | bash
+  fi
+fi
+
 # Repo files that stow must not link into $HOME.
 # Keep this list in sync with .stow-local-ignore.
 EXCLUDES=(
