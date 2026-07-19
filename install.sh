@@ -51,6 +51,18 @@ if [[ ! -d "$HOME/.sdkman" ]]; then
   fi
 fi
 
+# nvm is curl-installed (node itself is intentionally not in the Brewfile).
+# PROFILE=/dev/null because the repo .zshrc already contains the init lines —
+# the installer must not append to it.
+if [[ ! -d "$HOME/.nvm" ]]; then
+  if [[ $DRY_RUN -eq 1 ]]; then
+    echo "would install: nvm (via curl)"
+  else
+    echo "installing nvm..."
+    curl -o- "https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh" | PROFILE=/dev/null bash
+  fi
+fi
+
 # Repo files that stow must not link into $HOME.
 # Keep this list in sync with .stow-local-ignore.
 EXCLUDES=(

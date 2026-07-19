@@ -14,8 +14,6 @@ brew "httpie"
 brew "kubernetes-cli"
 # Ambitious Vim-fork focused on extensibility and agility
 brew "neovim"
-# Open-source, cross-platform JavaScript runtime environment
-brew "node@24"
 # Ruby version manager
 brew "rbenv"
 # Powerful, clean, object-oriented scripting language
@@ -33,6 +31,3 @@ cask "font-jetbrains-mono-nerd-font"
 cask "gcloud-cli"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-npm "corepack"
-npm "ts-node"
-npm "typescript"
