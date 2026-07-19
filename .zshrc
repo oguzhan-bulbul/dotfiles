@@ -112,6 +112,9 @@ source $ZSH/oh-my-zsh.sh
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
 
+# Keep `brew bundle dump` from re-adding vscode extension entries to Brewfile.
+export HOMEBREW_BUNDLE_DUMP_NO_VSCODE=1
+
 # The next line updates PATH for the Google Cloud SDK.
 if [ -f '/Users/ouzan/Downloads/google-cloud-sdk/path.zsh.inc' ]; then . '/Users/ouzan/Downloads/google-cloud-sdk/path.zsh.inc'; fi
 
