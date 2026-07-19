@@ -1,0 +1,117 @@
+"" .ideavimrc - Oguzhan BULBUL
+
+"" Base Settings
+"" ========================================================
+
+let mapleader = " "
+
+set scrolloff=10
+set number
+set relativenumber
+set showmode
+set showcmd
+set ignorecase
+set smartcase
+set incsearch
+set hlsearch
+set visualbell
+
+" Use system clipboard
+set clipboard+=unnamedplus
+
+"" Plugin Settings
+"" ========================================================
+set surround
+set highlightedyank
+set sneak
+set nerdtree
+set commentary
+set ideajoin
+set matchit
+
+"" Key mappings
+"" ========================================================
+
+" Pane navigation
+nnoremap <A-h> <C-w>h
+nnoremap <A-l> <C-w>l
+nnoremap <A-k> <C-w>k
+nnoremap <A-j> <C-w>j
+
+"" Leader commands
+"" ========================================================
+
+" LSP-like navigation
+nmap gd <Action>(GotoDeclaration)
+nmap gi <Action>(GotoImplementation)
+nmap gr <Action>(ShowUsages)
+nmap gy <Action>(GotoTypeDeclaration)
+nmap gs <Action>(GotoSuperMethod)
+nmap <leader>gt <Action>(GotoTest)
+
+" File navigation
+nmap <leader>ff <action>(GotoFile)
+nmap <leader>fg <action>(FindInPath)
+nmap <leader>fc <action>(GotoClass)
+nmap <leader>fr <Action>(RecentFiles)
+nmap <leader>fl <action>(RecentLocations)
+nmap <leader>fs <action>(GotoSymbol)
+nmap <leader>fa <Action>(GotoAction)
+nmap <leader><leader> <Action>(SearchEverywhere)
+
+" Refactoring
+nmap <leader>rn <Action>(RenameElement)
+nmap <leader>rm <Action>(ExtractMethod)
+nmap <leader>rv <Action>(IntroduceVariable)
+nmap <leader>rf <Action>(IntroduceField)
+nmap <leader>rs <Action>(ChangeSignature)
+nmap <leader>rr <Action>(Refactorings.QuickListPopupAction)
+nmap <leader>ro <Action>(OptimizeImports)
+
+" Window management
+nmap <leader>wv <Action>(SplitVertically)
+nmap <leader>ws <Action>(SplitHorizontally)
+nmap <leader>wu <Action>(Unsplit)
+nmap <leader>wm <Action>(MoveEditorToOppositeTabGroup)
+nmap <leader>q <Action>(CloseContent)
+
+" Actions / Code
+nmap <leader>ca <Action>(ShowIntentionActions)
+nmap <leader>cf <Action>(ReformatCode)
+nmap <leader>cg <Action>(Generate)
+nmap <leader>cs <Action>(Stop)
+nmap <leader>cr <Action>(RunClass)
+nmap <leader>cR <Action>(Run)
+nmap <leader>cd <Action>(DebugClass)
+nmap <leader>cD <Action>(Debug)
+
+" General utility
+nmap <leader>e :NERDTreeToggle<CR>
+vnoremap < <gv
+vnoremap > >gv
+nmap <D-j> <Action>(MethodDown)
+nmap <D-k> <Action>(MethodUp)
+nmap <C-d> <C-d>zz
+nmap <C-u> <C-u>zz
+nmap <leader>me <Action>(Maven.ExecuteGoal)
+map <leader>df <action>(ToggleFullScreen)
+nmap <C-n> <Action>(SelectNextOccurrence)
+vmap <C-n> <Action>(SelectNextOccurrence)
+
+" Open tool windows
+nmap <leader>ot <Action>(ActivateTerminalToolWindow)
+nmap <leader>oc <Action>(ActivateGitHubCopilotChatToolWindow)
+nmap <leader>om <Action>(ActivateMavenToolWindow)
+nmap <leader>od <Action>(ActivateDebugToolWindow)
+nmap <leader>og <Action>(ActivateVersionControlToolWindow)
+nmap <leader>os <Action>(ActivateServicesToolWindow)
+nmap <leader>ob <Action>(ActivateBuildToolWindow)
+nmap <leader>ok <Action>(CheckinProject)
+
+" Close tool windows
+nmap <leader>ha <Action>(HideActiveWindow)
+
+
+
+
+

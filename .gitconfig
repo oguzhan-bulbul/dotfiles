@@ -1,0 +1,7 @@
+[core]
+	autocrlf = input
+[user]
+	email = oguzhan-bulbul@outlook.com
+	name = Oguzhan BULBUL
+[init]
+	defaultBranch = main

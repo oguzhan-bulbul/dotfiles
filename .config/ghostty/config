@@ -1,0 +1,11 @@
+cursor-style=block
+cursor-style-blink=false
+shell-integration-features = no-cursor
+font-size = 20
+window-inherit-font-size = true
+window-width = 90
+window-height = 32
+window-position-y = 50
+window-position-x = 50
+theme = Catppuccin Mocha
+font-family = JetBrains Mono Nerd Font
