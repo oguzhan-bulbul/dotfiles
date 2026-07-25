@@ -29,6 +29,12 @@ end)
 -- Enable break indent
 vim.o.breakindent = true
 
+-- Use 2-space indentation by default
+vim.o.tabstop = 2
+vim.o.softtabstop = 2
+vim.o.shiftwidth = 2
+vim.o.expandtab = true
+
 -- Save undo history
 vim.o.undofile = true
 
