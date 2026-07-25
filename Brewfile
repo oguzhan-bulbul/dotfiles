@@ -18,6 +18,8 @@ brew "rbenv"
 brew "ruby", link: false
 # Organize software neatly under a single directory tree (e.g. /usr/local)
 brew "stow"
+# CLI tool for developing, testing, and using tree-sitter parsers (nvim-treesitter build dep)
+brew "tree-sitter-cli"
 # Fish-like fast/unobtrusive autosuggestions for zsh
 brew "zsh-autosuggestions"
 # Fish shell like syntax highlighting for zsh
