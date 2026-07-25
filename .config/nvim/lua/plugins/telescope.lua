@@ -17,6 +17,13 @@ return {
   config = function()
     -- Inside a telescope picker: <c-/> (insert) or ? (normal) shows all its keymaps
     require('telescope').setup {
+      pickers = {
+        find_files = {
+          -- Include dotfiles, but not the .git directory itself
+          hidden = true,
+          file_ignore_patterns = { '%.git/' },
+        },
+      },
       extensions = {
         ['ui-select'] = {
           require('telescope.themes').get_dropdown(),
