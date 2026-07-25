@@ -55,7 +55,12 @@ return {
           return
         end
         if not pcall(start, args.buf, lang) then
-          -- Parser not installed yet: install it, then attach
+          -- Parser not installed yet: install it, then attach. Skip languages
+          -- nvim-treesitter doesn't support (e.g. plugin UI filetypes), or the
+          -- install warning forces a hit-enter prompt on every such buffer.
+          if not vim.tbl_contains(ts.get_available(), lang) then
+            return
+          end
           ts.install(lang):await(function(err)
             if not err and vim.api.nvim_buf_is_valid(args.buf) then
               pcall(start, args.buf, lang)
