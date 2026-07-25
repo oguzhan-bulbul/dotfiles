@@ -32,6 +32,25 @@ set matchit
 "" Key mappings
 "" ========================================================
 
+" Delete/change go to the black hole register so they never clobber the
+" last yank (or the system clipboard via unnamedplus); <leader>d cuts
+nnoremap d "_d
+xnoremap d "_d
+nnoremap D "_D
+xnoremap D "_D
+nnoremap c "_c
+xnoremap c "_c
+nnoremap C "_C
+xnoremap C "_C
+nnoremap x "_x
+xnoremap x "_x
+nnoremap <leader>d d
+xnoremap <leader>d d
+nnoremap <leader>D D
+xnoremap <leader>D D
+" Paste over selection without yanking it
+xnoremap p "_dP
+
 " Pane navigation
 nnoremap <A-h> <C-w>h
 nnoremap <A-l> <C-w>l

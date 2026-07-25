@@ -88,6 +88,17 @@ vim.keymap.set('n', '<C-l>', '<C-w><C-l>', { desc = 'Move focus to the right win
 vim.keymap.set('n', '<C-j>', '<C-w><C-j>', { desc = 'Move focus to the lower window' })
 vim.keymap.set('n', '<C-k>', '<C-w><C-k>', { desc = 'Move focus to the upper window' })
 
+-- Delete/change go to the black hole register so they never clobber the
+-- last yank (or the system clipboard via unnamedplus); <leader>d cuts
+vim.keymap.set({ 'n', 'x' }, 'd', '"_d', { desc = 'Delete without yanking' })
+vim.keymap.set({ 'n', 'x' }, 'D', '"_D', { desc = 'Delete to EOL without yanking' })
+vim.keymap.set({ 'n', 'x' }, 'c', '"_c', { desc = 'Change without yanking' })
+vim.keymap.set({ 'n', 'x' }, 'C', '"_C', { desc = 'Change to EOL without yanking' })
+vim.keymap.set({ 'n', 'x' }, 'x', '"_x', { desc = 'Delete char without yanking' })
+vim.keymap.set({ 'n', 'x' }, '<leader>d', 'd', { desc = 'Cut (delete into register)' })
+vim.keymap.set({ 'n', 'x' }, '<leader>D', 'D', { desc = 'Cut to EOL' })
+vim.keymap.set('x', 'p', 'P', { desc = 'Paste over selection without yanking it' })
+
 -- [[ Basic Autocommands ]]
 
 -- Highlight when yanking (copying) text
