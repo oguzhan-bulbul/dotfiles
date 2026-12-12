@@ -140,6 +140,7 @@ if vim.g.vscode then
   map('n', '<leader>fa', 'workbench.action.showCommands')
   map('n', '<leader><leader>', 'workbench.action.quickOpen')
   map('n', '<leader>fy', 'copyRelativeFilePath')
+  map('n', '<leader>fY', 'copyFilePath')
   map('n', '<leader>fo', 'revealFileInOS')
   map('n', '<leader>fb', 'workbench.action.showAllEditorsByMostRecentlyUsed')
   vim.keymap.set('n', '<leader>fw', function()
