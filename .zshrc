@@ -131,3 +131,4 @@ export NVM_DIR="$HOME/.nvm"
 [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 export PATH="$HOME/.local/bin:$PATH"
 eval "$(rbenv init - zsh)"
+export PATH=/opt/homebrew/opt/libpq/bin:$PATH
