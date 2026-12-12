@@ -139,6 +139,12 @@ if vim.g.vscode then
   map('n', '<leader>fs', 'workbench.action.gotoSymbol')
   map('n', '<leader>fa', 'workbench.action.showCommands')
   map('n', '<leader><leader>', 'workbench.action.quickOpen')
+  map('n', '<leader>fy', 'copyRelativeFilePath')
+  map('n', '<leader>fo', 'revealFileInOS')
+  map('n', '<leader>fb', 'workbench.action.showAllEditorsByMostRecentlyUsed')
+  vim.keymap.set('n', '<leader>fw', function()
+    vscode.action('workbench.action.findInFiles', { args = { query = vim.fn.expand '<cword>' } })
+  end)
 
   -- Refactoring
   map('n', '<leader>rn', 'editor.action.rename')
@@ -180,6 +186,7 @@ if vim.g.vscode then
   map('n', '<leader>od', 'workbench.view.debug')
   map('n', '<leader>og', 'workbench.view.scm')
   map('n', '<leader>ob', 'workbench.action.output.toggleOutput')
+  map('n', '<leader>mp', 'markdown.showPreview')
   -- Hide panels
   map('n', '<leader>hp', 'workbench.action.closeSidebar') -- hide primary sidebar
   map('n', '<leader>hs', 'workbench.action.closeAuxiliaryBar') -- hide secondary sidebar
