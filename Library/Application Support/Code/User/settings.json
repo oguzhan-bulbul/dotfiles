@@ -74,7 +74,7 @@
   "workbench.layoutControl.enabled": false, // Hides UI toggle buttons in title bar
 
   // --- Clean Typography ---
-  "editor.fontFamily": "'JetBrains Mono', 'Fira Code', monospace",
+  "editor.fontFamily": "'JetBrainsMono Nerd Font', 'JetBrainsMono NF', monospace",
   "editor.fontLigatures": true,
   "editor.fontSize": 14,
   "editor.lineHeight": 1.6, // Gives code room to breathe
