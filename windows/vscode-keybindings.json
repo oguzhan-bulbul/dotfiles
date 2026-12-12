@@ -1,0 +1,84 @@
+// Windows copy of Library/Application Support/Code/User/keybindings.json.
+// Same bindings with cmd -> ctrl. When you change one file, change the other.
+// Not carried over: cmd+j / cmd+k (neovim ]m [m) and cmd+n cmd+f (new Java
+// class): on Windows ctrl+k starts VS Code's chords and ctrl+n opens a file.
+[
+  {
+    "key": "ctrl+1",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "sideBarFocus",
+  },
+  {
+    "key": "ctrl+shift+i",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "sideBarFocus",
+  },
+  {
+    "key": "ctrl+shift+i",
+    "command": "workbench.action.toggleAuxiliaryBar",
+    "when": "auxiliaryBarFocus",
+  },
+  {
+    "key": "escape",
+    "command": "workbench.action.focusActiveEditorGroup",
+    "when": "sideBarFocus || panelFocus || auxiliaryBarFocus",
+  },
+  {
+    "key": "ctrl+shift+,",
+    "command": "editor.action.fontZoomIn",
+  },
+  {
+    "key": "ctrl+shift+.",
+    "command": "editor.action.fontZoomOut",
+  },
+  {
+    "key": "ctrl+5",
+    "command": "workbench.view.extension.spring",
+  },
+  {
+    "key": "ctrl+1",
+    "command": "workbench.view.explorer",
+    "when": "viewContainer.workbench.view.explorer.enabled",
+  },
+  {
+    "key": "ctrl+shift+e",
+    "command": "-workbench.view.explorer",
+    "when": "viewContainer.workbench.view.explorer.enabled",
+  },
+  {
+    "key": "ctrl+2",
+    "command": "workbench.view.debug",
+    "when": "viewContainer.workbench.view.debug.enabled",
+  },
+  {
+    "key": "ctrl+shift+d",
+    "command": "-workbench.view.debug",
+    "when": "viewContainer.workbench.view.debug.enabled",
+  },
+  {
+    "key": "ctrl+3",
+    "command": "workbench.view.scm",
+    "when": "workbench.scm.active",
+  },
+  {
+    "key": "ctrl+shift+g",
+    "command": "-workbench.view.scm",
+    "when": "workbench.scm.active",
+  },
+  {
+    "key": "ctrl+4",
+    "command": "workbench.view.extension.test",
+  },
+  {
+    "key": "ctrl+shift+d",
+    "command": "spring-boot-dashboard.localapp.debug-multiple",
+  },
+  {
+    "key": "shift+enter",
+    "command": "workbench.action.terminal.sendSequence",
+    "args": {
+      "text": "\u001b\r",
+    },
+    "when": "terminalFocus",
+  },
+]

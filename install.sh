@@ -72,6 +72,7 @@ EXCLUDES=(
   "install.sh"
   "README.md"
   "Brewfile"
+  "windows"
   ".DS_Store"
 )
 

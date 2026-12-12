@@ -1,0 +1,123 @@
+{
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "files.autoSave": "afterDelay",
+  "editor.minimap.enabled": false,
+  "editor.lineNumbers": "relative",
+  "extensions.experimental.affinity": {
+    "asvetliakov.vscode-neovim": 1,
+  },
+  "[markdown]": {
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one",
+  },
+  "redhat.telemetry.enabled": true,
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "prisma": false,
+    "dart": false,
+  },
+  "files.associations": {
+    "*.css": "css",
+  },
+  "[css]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "python.defaultInterpreterPath": "/opt/homebrew/bin/python3",
+  "chat.mcp.gallery.enabled": true,
+  "claudeCode.preferredLocation": "sidebar",
+  "jdk.telemetry.enabled": true,
+  "[java]": {
+    "editor.defaultFormatter": "josevseb.google-java-format-for-vs-code",
+  },
+  "terminal.integrated.fontSize": 15,
+  "terminal.integrated.mouseWheelScrollSensitivity": 3,
+  "terminal.integrated.gpuAcceleration": "off",
+  "git.enableSmartCommit": true,
+  "git.confirmSync": false,
+  "git.autofetch": true,
+  "explorer.confirmDelete": false,
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.test.ts, ${capture}.integration.test.ts",
+    "*.tsx": "${capture}.test.tsx, ${capture}.browser.test.tsx",
+  },
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "josevseb.google-java-format-for-vs-code",
+  "vscode-neovim.highlightGroups.highlights": {
+    "IncSearch": {
+      "backgroundColor": "theme.editor.findMatchBackground",
+    },
+    "CurSearch": {
+      "backgroundColor": "theme.editor.findMatchBackground",
+    },
+    "Search": {
+      "backgroundColor": "theme.editor.findMatchHighlightBackground",
+    },
+    "Substitute": {
+      "backgroundColor": "theme.editor.foreground",
+      "color": "theme.editor.background",
+    },
+  }, // Hides the far-left icon bar
+  "workbench.startupEditor": "none", // Empty screen on launch
+  "workbench.editor.showTabs": "single", // Hides the file path at the top
+  "editor.scrollbar.vertical": "hidden", // Hides scrollbars (you're using Vim anyway)
+  "editor.scrollbar.horizontal": "hidden",
+  "window.commandCenter": false, // Hides the top search bar
+  "workbench.layoutControl.enabled": false, // Hides UI toggle buttons in title bar
+
+  // --- Clean Typography ---
+  "editor.fontFamily": "'JetBrains Mono', 'Fira Code', monospace",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.6, // Gives code room to breathe
+  "editor.cursorBlinking": "solid", // Less distracting cursor
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "chat.viewSessions.orientation": "stacked",
+  "editor.unicodeHighlight.allowedLocales": {
+    "tr": true,
+  },
+  "dart.flutterSdkPath": "/Users/ouzan/dev/tools/flutter",
+  "dart.openDevTools": "flutter",
+  "editor.linkedEditing": true,
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "typescript.experimental.useTsgo": true,
+  "security.workspace.trust.untrustedFiles": "open",
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+  },
+  "yaml.disableSchemaDetection": [
+    "**/.github/workflows/*.yml",
+    "**/.github/workflows/*.yaml",
+    "**/.gitea/workflows/*.yml",
+    "**/.gitea/workflows/*.yaml",
+    "**/.forgejo/workflows/*.yml",
+    "**/.forgejo/workflows/*.yaml",
+  ],
+  "vs-kubernetes": {
+    "vs-kubernetes.suppress-helm-not-found-alerts": true,
+  },
+  "intellij.region": "europe",
+  "intellij.dataSharing": "none",
+  "[c]": {
+    "editor.defaultFormatter": "ms-vscode.cpptools",
+  },
+  "editor.experimentalGpuAcceleration": "on",
+  "editor.textMateWebAssembly": true,
+  "git.detectWorktrees": true,
+  "workbench.colorTheme": "Light Modern",
+}
