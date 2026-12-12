@@ -2,8 +2,8 @@
 
 Manual setup for a Windows machine that does not clone this repo. Download
 each file from GitHub (open it, then **Raw** → Save As) and put it where the
-table says. The result matches the Mac: same leader keys, same `ctrl+1…5`
-panels (`cmd` on the Mac), same look.
+table says. The result matches the Mac: same leader keys, same look, and the
+panel keys under the same thumb: `alt+1…5` here, `cmd+1…5` on the Mac.
 
 ## 1. Install
 
@@ -65,7 +65,7 @@ Insert mode keeps the usual Windows `ctrl+c` / `ctrl+v`.
 The Mac files are the source. After changing them, download the changed files
 again on Windows. A change made on Windows has to be carried back to the repo
 by hand. `windows/vscode-keybindings.json` mirrors the Mac `keybindings.json`
-with `cmd` → `ctrl`: change both together.
+with `cmd` → `alt`: change both together.
 
 Turn VS Code Settings Sync off on the work machine (or leave Settings and
 Keybindings unticked), so it does not overwrite these files.

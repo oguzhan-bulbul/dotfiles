@@ -1,20 +1,22 @@
 // Windows copy of Library/Application Support/Code/User/keybindings.json.
-// Same bindings with cmd -> ctrl. When you change one file, change the other.
+// Same bindings with cmd -> alt: alt sits where cmd does on a Mac keyboard,
+// next to the space bar. Keys that are ctrl on the Mac stay ctrl.
+// When you change one file, change the other.
 // Not carried over: cmd+j / cmd+k (neovim ]m [m) and cmd+n cmd+f (new Java
 // class): on Windows ctrl+k starts VS Code's chords and ctrl+n opens a file.
 [
   {
-    "key": "ctrl+1",
+    "key": "alt+1",
     "command": "workbench.action.toggleSidebarVisibility",
     "when": "sideBarFocus",
   },
   {
-    "key": "ctrl+shift+i",
+    "key": "alt+shift+i",
     "command": "workbench.action.toggleSidebarVisibility",
     "when": "sideBarFocus",
   },
   {
-    "key": "ctrl+shift+i",
+    "key": "alt+shift+i",
     "command": "workbench.action.toggleAuxiliaryBar",
     "when": "auxiliaryBarFocus",
   },
@@ -32,11 +34,11 @@
     "command": "editor.action.fontZoomOut",
   },
   {
-    "key": "ctrl+5",
+    "key": "alt+5",
     "command": "workbench.view.extension.spring",
   },
   {
-    "key": "ctrl+1",
+    "key": "alt+1",
     "command": "workbench.view.explorer",
     "when": "viewContainer.workbench.view.explorer.enabled",
   },
@@ -46,7 +48,7 @@
     "when": "viewContainer.workbench.view.explorer.enabled",
   },
   {
-    "key": "ctrl+2",
+    "key": "alt+2",
     "command": "workbench.view.debug",
     "when": "viewContainer.workbench.view.debug.enabled",
   },
@@ -56,7 +58,7 @@
     "when": "viewContainer.workbench.view.debug.enabled",
   },
   {
-    "key": "ctrl+3",
+    "key": "alt+3",
     "command": "workbench.view.scm",
     "when": "workbench.scm.active",
   },
@@ -66,7 +68,7 @@
     "when": "workbench.scm.active",
   },
   {
-    "key": "ctrl+4",
+    "key": "alt+4",
     "command": "workbench.view.extension.test",
   },
   {
