@@ -1,0 +1,3 @@
+# Compiler options of jdtls (java.settings.url).
+# Build a module even when an optional dependency of a library is missing, as javac does.
+org.eclipse.jdt.core.incompleteClasspath=warning
