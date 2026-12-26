@@ -73,6 +73,7 @@ EXCLUDES=(
   "README.md"
   "Brewfile"
   "windows"
+  "linux"
   ".DS_Store"
 )
 

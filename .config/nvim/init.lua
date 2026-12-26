@@ -202,58 +202,10 @@ if vim.g.vscode then
   return
 end
 
--- [[ Native-only keymaps: IdeaVim/VS Code parity ]]
--- (VS Code block above defines its own versions and returns early)
-
--- Window management, same as <leader>w* in .ideavimrc
-vim.keymap.set('n', '<leader>wv', '<C-w>v', { desc = 'Split [W]indow [V]ertically' })
-vim.keymap.set('n', '<leader>ws', '<C-w>s', { desc = 'Split [W]indow horizontally' })
-vim.keymap.set('n', '<leader>wu', '<C-w>o', { desc = '[W]indow [U]nsplit (close others)' })
-vim.keymap.set('n', '<leader>wm', '<C-w>x', { desc = '[W]indow [M]ove (swap with other split)' })
-
--- Close current buffer, same as CloseContent in the IDEs
-vim.keymap.set('n', '<leader>q', '<cmd>bdelete<CR>', { desc = 'Close buffer' })
-
--- Toggle a bottom terminal split, same as <leader>ot in .ideavimrc
-local term_buf = nil
-vim.keymap.set('n', '<leader>ot', function()
-  for _, win in ipairs(vim.api.nvim_tabpage_list_wins(0)) do
-    if vim.bo[vim.api.nvim_win_get_buf(win)].buftype == 'terminal' then
-      vim.api.nvim_win_close(win, false)
-      return
-    end
-  end
-  vim.cmd 'botright 15split'
-  if term_buf and vim.api.nvim_buf_is_valid(term_buf) then
-    vim.api.nvim_win_set_buf(0, term_buf)
-  else
-    vim.cmd 'terminal'
-    term_buf = vim.api.nvim_get_current_buf()
-  end
-  vim.cmd 'startinsert'
-end, { desc = '[O]pen [T]erminal (toggle)' })
-
--- [[ Install `lazy.nvim` plugin manager ]]
---    See `:help lazy.nvim.txt` or https://github.com/folke/lazy.nvim for more info
-local lazypath = vim.fn.stdpath 'data' .. '/lazy/lazy.nvim'
-if not (vim.uv or vim.loop).fs_stat(lazypath) then
-  local lazyrepo = 'https://github.com/folke/lazy.nvim.git'
-  local out = vim.fn.system { 'git', 'clone', '--filter=blob:none', '--branch=stable', lazyrepo, lazypath }
-  if vim.v.shell_error ~= 0 then
-    error('Error cloning lazy.nvim:\n' .. out)
-  end
-end
-
----@type vim.Option
-local rtp = vim.opt.rtp
-rtp:prepend(lazypath)
-
--- [[ Configure and install plugins ]]
---  Check plugin status with :Lazy, update with :Lazy update
---  Every file in lua/plugins/ returns a plugin spec; lazy.nvim loads them all
-require('lazy').setup {
-  { import = 'plugins' },
-}
+-- [[ Neovim in the terminal ]]
+-- LazyVim plus lua/config and lua/plugins. LazyVim's defaults load after this file, so what must
+-- override them lives there and not above.
+require 'config.lazy'
 
 -- The line beneath this is called `modeline`. See `:help modeline`
 -- vim: ts=2 sts=2 sw=2 et
